@@ -88,6 +88,7 @@ a{
     font-weight:900;
     color:#1f2937;
 }
+
 figcaption{
     max-width:140px;
     flex-wrap:wrap;
@@ -127,10 +128,14 @@ button{
 .call-to-action{
     display:flex;
     justify-content: center;
+    align-items: center;
     gap:10px;
     background-color: #3882f6;
     padding:50px;
     color: #F9FAF8;
+    width:60%;
+    margin:0px auto;
+    border-radius:10px;
 }
 
 .call-to-action button{
@@ -159,13 +164,16 @@ button{
 }
 
 .quote-text{
-    max-width:500px;
+    max-width:600px;
     font-size:36px;
     color:#1f2937;
-    font-weight:300;
+   
     font-style:italic;
 }
 
 .attribution{
+    font-weight:900;
+    color:#1f2937;
+    text-align:right;
 
 }
