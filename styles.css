@@ -1,0 +1,171 @@
+*{
+    box-sizing:border-box;
+    margin:0;
+    padding:0;
+}
+body{
+    display:flex;
+    flex-direction: column;
+    width:100vw;
+    gap:50px;
+    font-family: Roboto, sans-serif;
+    overflow-x: hidden;
+}
+
+.header,.footer{
+    background-color: #1F2937;
+    color:white;
+    padding:20px;
+    
+}
+
+.logo{
+    font-size:24px;
+    color:#F9FAF8;
+    font-weight:900;
+}
+
+.header{
+    display:flex;
+    flex-direction: column;
+    padding: 20px 60px;
+    
+}
+
+header{
+    
+    display:flex;
+    justify-content: space-between;
+    margin-bottom:30px;
+    
+}
+
+
+ul{
+    display:flex;
+    gap:10px;
+}
+
+li{
+    list-style-type: none;
+}
+
+a{
+    text-decoration: none;
+    color:white;
+}
+
+.header-content{
+    display:flex;
+    justify-content: space-around;
+}
+
+.left{
+    display:flex;
+    flex-flow: column wrap;
+    max-width:300px;
+}
+
+.card-container{
+    display:flex;
+    gap:20px;
+    justify-content: center;
+    min-width:50vw;
+ 
+
+}
+
+.middle{
+    display:flex;
+    flex-direction: column;
+    gap:30px;
+}
+
+.middle-text{
+    display:flex;
+    justify-content: center;
+    font-size:36px;
+    font-weight:900;
+    color:#1f2937;
+}
+figcaption{
+    max-width:140px;
+    flex-wrap:wrap;
+    text-align:center;
+}
+
+button{
+    background-color: #3882f6;
+    width:100px;
+    height:30px;
+    padding:10px;
+    text-align: center;
+    color: #F9FAF8;
+    border-radius:5px;
+    border:none;
+    display:flex;
+    justify-content: center;
+    align-items:center;
+    font-size:16px;
+
+}
+.figure{
+    display:flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.box{
+    box-sizing: border-box;
+    width:100px;
+    height:100px;
+    border:2px solid skyblue;
+    border-radius: 10px;
+    
+}
+
+.call-to-action{
+    display:flex;
+    justify-content: center;
+    gap:10px;
+    background-color: #3882f6;
+    padding:50px;
+    color: #F9FAF8;
+}
+
+.call-to-action button{
+    border:2px solid #f9faf8;
+}
+
+.hero{
+    font-size:48px;
+    color:#F9FAF8;
+    font-weight: 900;
+}
+
+.footer{
+    display:flex;
+    justify-content: center;
+    align-items:center;
+}
+
+.quote{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-flow:column wrap;
+    background-color: #e5e7eb;
+    padding:20px 0;
+}
+
+.quote-text{
+    max-width:500px;
+    font-size:36px;
+    color:#1f2937;
+    font-weight:300;
+    font-style:italic;
+}
+
+.attribution{
+
+}
